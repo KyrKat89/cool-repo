@@ -1,3 +1,3 @@
 # cool-repo
 
-[Click here](https://google.com)
+[Click here](chrome-untrusted://crosh/)
